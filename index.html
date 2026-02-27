@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pac-Man Arcade</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Pac-Man Arcade</h1>
+      <p class="tagline">Chomp dots, dodge ghosts, and chase high scores.</p>
+      <a class="cta" href="#about">Press Start</a>
+    </header>
+
+    <main>
+      <section id="about" class="panel">
+        <h2>About the Game</h2>
+        <p>
+          Pac-Man is one of the most iconic arcade games ever made. Navigate mazes,
+          collect pellets, grab power-ups, and outsmart Blinky, Pinky, Inky, and Clyde.
+        </p>
+      </section>
+
+      <section class="panel grid">
+        <article class="card">
+          <h3>Classic Rules</h3>
+          <ul>
+            <li>Eat every dot to clear the maze.</li>
+            <li>Avoid ghosts unless powered up.</li>
+            <li>Use tunnels to escape danger.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Ghost Squad</h3>
+          <p><strong>Blinky:</strong> Aggressive chaser.</p>
+          <p><strong>Pinky:</strong> Ambush strategist.</p>
+          <p><strong>Inky:</strong> Unpredictable movement.</p>
+          <p><strong>Clyde:</strong> Wanders and surprises.</p>
+        </article>
+
+        <article class="card score">
+          <h3>Mini Dot Counter</h3>
+          <p>Click to help Pac-Man eat dots!</p>
+          <div class="counter" aria-live="polite">
+            <span id="dots">0</span>
+            <span>dots eaten</span>
+          </div>
+          <button id="chompBtn">Chomp!</button>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>Waka waka forever. 🟡</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
