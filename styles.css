@@ -1,0 +1,105 @@
+:root {
+  --bg: #070b34;
+  --panel: #11194d;
+  --text: #f7f7ff;
+  --accent: #ffd90f;
+  --ghost-pink: #ff6ec7;
+  --ghost-cyan: #4cf2ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #111b6f 0%, var(--bg) 50%, #03041b 100%);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 1.25rem 3rem;
+  border-bottom: 2px dashed rgba(255, 217, 15, 0.4);
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 4rem);
+  margin: 0;
+  color: var(--accent);
+  text-shadow: 0 0 10px rgba(255, 217, 15, 0.8);
+}
+
+.tagline {
+  max-width: 640px;
+  margin: 0.8rem auto 1.3rem;
+  opacity: 0.95;
+}
+
+.cta,
+button {
+  display: inline-block;
+  background: var(--accent);
+  color: #121212;
+  padding: 0.7rem 1.2rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+.panel {
+  background: rgba(17, 25, 77, 0.85);
+  border: 1px solid rgba(76, 242, 255, 0.25);
+  border-radius: 14px;
+  padding: 1.2rem;
+  margin: 1rem 0;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: rgba(7, 11, 52, 0.95);
+  border: 1px solid rgba(255, 110, 199, 0.25);
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: var(--ghost-cyan);
+}
+
+.counter {
+  font-size: 1.5rem;
+  display: flex;
+  gap: 0.45rem;
+  align-items: baseline;
+  margin: 0.6rem 0;
+}
+
+#dots {
+  color: var(--accent);
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+footer {
+  text-align: center;
+  padding: 1.25rem;
+  opacity: 0.9;
+}
